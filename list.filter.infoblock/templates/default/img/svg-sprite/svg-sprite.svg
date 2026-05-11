@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><symbol id="svg-sprite">
+    
+    <symbol id="arrow-down" viewBox="0 0 14 9"><path stroke-width="1.5" d="M13 1L7 7 1 1"/></symbol>
+    <symbol id="arrow-right" viewBox="0 0 10 8"><path stroke-width="1.2" d="M5 .667L8.333 4m0 0L5 7.333M8.333 4H0"/></symbol>
+    <symbol id="chevron-l" viewBox="0 0 9 14"><path stroke-width="1.5" d="M8.2 1l-7 6 7 6"/></symbol>
+    <symbol id="chevron-r" viewBox="0 0 10 14"><path stroke-width="1.5" d="M1.2 1l7 6-7 6"/></symbol>
+    <symbol id="chevron-d" viewBox="0 0 14 9"><path stroke-width="1.5" d="M13 1L7 7 1 1"/></symbol>
+    <symbol id="download" viewBox="0 0 16 16"><path stroke-width="1.2" d="M12.11 6.452L8 10.48m0 0L3.89 6.452M8 10.48V1.777M3.203 13.622h9.59"/></symbol>
+    <symbol id="arrow-left" viewBox="0 0 10 9"><path stroke-width="1.2" d="M5 1L1.667 4.333m0 0L5 7.667M1.667 4.333H10"/></symbol>
+    <symbol id="arrow-d" viewBox="0 0 10 11"><path stroke-width="1.333" d="M1.297 5.926L5 9.63m0 0l3.703-3.704M5.001 9.63V.37"/></symbol>
+    <symbol id="arrow-ru" viewBox="0 0 8 8"><path stroke-width="1.2" d="M2.397 1.054h4.714m0 0v4.714m0-4.714L1.22 6.946"/></symbol>
+
+</symbol></svg>

@@ -1,0 +1,24 @@
+a.news-card__heading_a:hover {
+    color: #3d61f3;
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out;
+}
+
+[v-cloak] {
+    display: none;
+}
+
+.procurement__no-results {
+    text-align: center;
+    padding: 60px 20px;
+    color: #161333;
+    margin-top: inherit;
+}
+
+.procurement__no-results-content p {
+    font-family: Trola LatCyr;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 40px;
+    letter-spacing: -0.32px;
+    opacity: 1;
+}
